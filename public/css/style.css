@@ -976,6 +976,91 @@ p { margin-bottom: 1rem; }
 .media-card-body { padding: 1.5rem; }
 .media-card-body h3 { font-size: 1.1rem; margin-bottom: 0.5rem; }
 .media-card-body p { color: var(--text-light); font-size: 0.95rem; margin: 0; }
+.media-label .fa-newspaper { color: var(--primary); }
+
+/* Media Highlights */
+.media-highlights {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+.press-card .media-card-body .btn { margin-top: 1rem; }
+.press-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  background: var(--border);
+}
+.press-images a { display: block; overflow: hidden; }
+.press-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: var(--transition);
+}
+.press-images a:hover img { transform: scale(1.03); }
+.social-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.social-highlight-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.15rem;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-decoration: none;
+  transition: var(--transition);
+}
+.social-highlight-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+  border-color: rgba(11, 61, 145, 0.25);
+}
+.social-highlight-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.05rem;
+  background: var(--primary);
+}
+.social-highlight-icon.facebook { background: #1877F2; }
+.social-highlight-icon.instagram { background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF, #515BD4); }
+.social-highlight-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+.social-highlight-text strong {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--text-light);
+  font-weight: 600;
+}
+.social-highlight-text span {
+  color: var(--dark);
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+.social-highlight-arrow {
+  margin-left: auto;
+  color: var(--text-light);
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
 
 /* â”€â”€â”€â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    CONTACT PAGE
@@ -2487,6 +2572,8 @@ p { margin-bottom: 1rem; }
     grid-template-columns: 1fr;
   }
   .media-grid { grid-template-columns: 1fr; }
+  .media-highlights { grid-template-columns: 1fr; }
+  .press-images { grid-template-columns: 1fr; }
 
   /* Intro */
   .intro-stats { justify-content: center; }
